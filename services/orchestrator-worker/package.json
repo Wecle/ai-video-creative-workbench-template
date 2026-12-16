@@ -16,20 +16,20 @@
     "@creative/observability": "workspace:*",
     "@creative/providers": "workspace:*",
     "@creative/workflows": "workspace:*",
-    "@opentelemetry/api": "^1.9.0",
-    "@opentelemetry/exporter-trace-otlp-http": "^0.222.0",
-    "@opentelemetry/sdk-node": "^0.222.0",
+    "@opentelemetry/api": "^1.10.0",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.302.0",
+    "@opentelemetry/sdk-node": "^0.302.0",
     "@temporalio/activity": "catalog:",
     "@temporalio/worker": "catalog:",
-    "drizzle-orm": "^0.45.3",
+    "drizzle-orm": "^0.45.4",
     "ioredis": "catalog:",
-    "postgres": "^3.4.7",
+    "postgres": "^4.3.0",
     "zod": "catalog:"
   },
   "devDependencies": {
     "@temporalio/testing": "catalog:",
     "tsup": "catalog:",
-    "tsx": "^4.20.3",
+    "tsx": "^4.23.16",
     "typescript": "catalog:",
     "vitest": "catalog:"
   }
